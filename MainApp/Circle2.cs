@@ -1,0 +1,24 @@
+using System;
+
+namespace MainApp;
+
+public class Circle2 : GeometricObject
+{
+    protected double radius;
+    public Circle2(double radius)
+    {
+        this.radius = radius;
+    }
+    public override string ToString()
+    {
+        return $"Circle[radius = {radius}]";
+    }
+    public double GetPerimeter()
+    {
+        return 2 * Math.PI * radius;
+    }
+    public double GetArea()
+    {
+        return Math.PI * (radius * radius);
+    }
+}
